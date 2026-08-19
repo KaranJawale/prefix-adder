@@ -1,0 +1,17 @@
+# Verilator build artifacts / simulation output
+sim/
+obj_dir/
+*.o
+*.d
+
+# Waveform dumps
+*.vcd
+*.fst
+*.fst.hier
+waveforms/*.vcd
+waveforms/*.fst
+
+# Editor / OS cruft
+*.swp
+*~
+.DS_Store
